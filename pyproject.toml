@@ -11,6 +11,6 @@ dependencies = [
     "openpyxl",
     "ipykernel",
     "sqlalchemy",
-    "ollama>=0.6.0",
+    "ollama>=0.6.1",
     "scikit-ollama>=0.3.2",
 ]
